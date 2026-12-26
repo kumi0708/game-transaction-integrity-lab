@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>キラナイデ — 電源を切ると、ふえる</title>
+<meta name="description" content="データ転送の途中で電源を切ると、1匹が2匹になる。増えた群れで門を開けていくドット絵アクション。でも、銀行だけはふやせない。トランザクションの原子性を遊んで確かめる。">
+<meta property="og:title" content="キラナイデ"><meta property="og:description" content="電源を切らないでください。切ると、ふえるから。"><meta property="og:image" content="https://kumi0708.github.io/game-transaction-integrity-lab/images/hero.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1b0f3a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'><path fill='%231b0f3a' d='M0 0h8v8H0z'/><path fill='%23ff3b5c' d='M3 0h2v1H3z'/><path fill='%23ffdc3a' d='M2 1h4v1h1v5H1V2h1z'/><path fill='%231b0f3a' d='M2 3h1v2H2zM5 3h1v2H5z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<header><a class="brand" href="#/">キラナイデ</a><nav><a id="nplay" href="#/">遊ぶ</a><a id="nlab" href="#/lab">ラボ</a></nav><span class="gap"></span><button id="sound"></button><button id="lang"></button><a class="gh" href="https://github.com/kumi0708/game-transaction-integrity-lab">GitHub</a></header>
+<main id="game"><canvas id="screen" aria-label="game"></canvas>
+<div id="title"><h1 id="logo" aria-label="キラナイデ"></h1><p id="sub" hidden>KIRANAIDE = “don’t turn it off”</p><p id="tag"></p><p id="lead"></p><button id="go" class="go"><i></i><span></span></button><div id="stages" class="row"></div><p id="keys"></p></div>
+<p id="hint" hidden></p>
+<div id="tools" hidden><button id="kind"></button><button id="exit"></button></div>
+<div id="touch" hidden><button data-k="l" aria-label="left">◀</button><button data-k="r" aria-label="right">▶</button><button id="tp" data-k="p"></button><button id="tj" data-k="j"></button></div>
+<div id="result" role="dialog" aria-labelledby="rt" hidden></div></main>
+<main id="lab" hidden></main>
+<script type="module" src="js/app.mjs"></script>
+</body>
+</html>
